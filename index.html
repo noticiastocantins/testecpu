@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Estresse da CPU (Fatorial)</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 50px; }
+        #resetButton { 
+            background-color: #d9534f; color: white; border: none; 
+            padding: 15px 30px; font-size: 1.2em; border-radius: 5px; 
+            cursor: pointer; transition: background-color 0.3s;
+        }
+        #resetButton:hover { background-color: #c9302c; }
+        #resultado { 
+            margin-top: 30px; padding: 20px; border: 1px solid #ccc; 
+            background-color: #f8f8f8; text-align: left; 
+        }
+        .stress-info { color: #5bc0de; font-weight: bold; }
+        .loading { color: orange; }
+    </style>
+</head>
+<body>
+    <h1>Teste de Estresse de CPU (Fatorial de 300.000)</h1>
+    <button id="resetButton">RESET: Iniciar 5 Testes de Estresse</button>
+    
+    <div id="resultado">
+        <p>Aguardando o início do teste...</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
